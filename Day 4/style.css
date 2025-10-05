@@ -1,0 +1,40 @@
+.header{
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-around;
+
+
+    gap: px;
+    margin-bottom: 20px;
+}
+.but{
+    display:flex;
+    gap:20px;
+}
+
+.but button {
+    
+    font-size:20px;
+    align-items: center;
+    border: none;
+    outline: none;
+    background: none;
+    cursor:pointer
+
+
+}
+.Search input{
+    border:none;
+    font-size: 20px;
+    padding:5px;
+    width:300px;
+
+}
+.footer{ 
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    
+
+}

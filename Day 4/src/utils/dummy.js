@@ -1,0 +1,2 @@
+const arr =[{cloth:"Shirt",off:"10-20%", price:"200"},{cloth:"kurta",off:"20-30%", price:"1000"},{cloth:"Pant",off:"5-20%" , price:"500"},{cloth:"T-Shirt",off:"40-50%" , price:"2000"},{cloth:"Top-Town",off:"20-30%" , price:"1500"},{cloth:"Dupatta",off:"30-40%" , price:"300"},{cloth:"Koti",off:"25-30%" , price:"100"},{cloth:"safa",off:"10-20%" , price:"700"}]
+export default arr;
